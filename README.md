@@ -49,6 +49,6 @@ The following resources are available for students, researchers, and tourism pra
 2. [Sustainable Tourism Impact Assessment](sustainable-tourism-impact-assessment.md) – A framework for understanding tourism impacts.
 
 3. [Community Sustainable Tourism Questionnaire](community-sustainable-tourism-questionnaire.md) – An illustrative questionnaire for studying community awareness and perceptions of sustainable tourism.
-Licence
+
 
 This project is licensed under the MIT License.
